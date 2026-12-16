@@ -37,7 +37,7 @@ See `src/components/InfoModal.jsx` for copy examples.
 
 ## Current Status
 
-**Last verified:** 2026-11-13. The last feature work was 2025-12-22 (the access overlay on the login window, the download grid, the decade selector; plans in `claude-plans/`). Since then: a security baseline (#7, 2026-10-04) and page views counted with Vercel Web Analytics (#10, 2026-10-28). `git log` is the record.
+**Last verified:** 2026-12-16. The last feature work was 2025-12-22 (the access overlay on the login window, the download grid, the decade selector; plans in `claude-plans/`). Since then: a security baseline (#7, 2026-10-04), page views counted with Vercel Web Analytics (#10, 2026-10-28) and Dependabot's package bumps (#11, #13). `git log` is the record.
 
 **Ideas banked on 2025-12-21, not checked since:**
 - Sentry → Slack integration
