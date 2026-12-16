@@ -364,7 +364,7 @@ function InfoModal({
             // VISITS COUNTED VIA VERCEL // NO COOKIES // NO IP RETAINED
             <br />
             <br />
-            // OVERSIGHT: POSTHOG, SENTRY
+            // OVERSIGHT: VERCEL, SENTRY
             <br />
             // INQUIRIES: hello@kevinhg.com
           </PrivacyText>

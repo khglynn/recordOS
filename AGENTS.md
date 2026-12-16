@@ -7,7 +7,7 @@
 A Windows 95-style music visualization app for Spotify. Shows your most-loved albums ranked by liked track count. Dark Matrix/terminal aesthetic. Nostalgic, grungy, cool.
 
 **Live:** https://record-os.kevinhg.com (also: ros.kevinhg.com)
-**Dev:** https://dev.record-os.kevinhg.com still serves the old `dev` branch (last commit 2026-05-05, behind `main`); changes no longer ship through it (Git Workflow, below)
+**Dev:** https://dev.record-os.kevinhg.com still serves the old `dev` branch (last commit 2026-05-05). It has drifted from `main` both ways, so don't build on it, merge it or deploy from it; changes ship through pull requests to `main` (Git Workflow, below)
 
 ## The Vibe
 
@@ -119,7 +119,7 @@ Safari has CSS Grid rendering issues. The codebase has browser detection that se
 
 ## Git Workflow
 
-`main` deploys to production (https://record-os.kevinhg.com), and GitHub refuses a direct push to it: the `protect-main` ruleset requires a pull request. So work on a branch, open a pull request, and merge it yourself (squash) once an independent review is clean, then check the live site. Nothing runs CI on a pull request here yet, so run `npm run build` before you push.
+`main` deploys to production (https://record-os.kevinhg.com), and GitHub refuses a direct push to it: the `protect-main` ruleset requires a pull request. So work on a branch, open a pull request, and merge it yourself (squash) once an independent review is clean, then check the live site; a Gabby worker leaves the merge to her merge gate. No GitHub Actions check runs on a pull request here (Vercel builds a preview of each pushed branch), so run `npm run build` before you push.
 
 ## Always-Allowed
 - Running `npm run dev`, `npm run build`
